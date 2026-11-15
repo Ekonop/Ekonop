@@ -1,42 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96">
 <rect x="0" y="8" width="880" height="18" rx="6" fill="#161b22"/>
-<rect x="0.0" y="8" width="343.1" height="18" fill="#f1e05a"/>
-<rect x="343.1" y="8" width="167.7" height="18" fill="#00B4AB"/>
-<rect x="510.8" y="8" width="147.1" height="18" fill="#3178c6"/>
-<rect x="657.9" y="8" width="36.4" height="18" fill="#f34b7d"/>
-<rect x="694.3" y="8" width="32.2" height="18" fill="#00ADD8"/>
-<rect x="726.4" y="8" width="28.5" height="18" fill="#dea584"/>
-<rect x="755.0" y="8" width="27.9" height="18" fill="#3572A5"/>
-<rect x="782.9" y="8" width="24.2" height="18" fill="#DA3434"/>
-<rect x="807.1" y="8" width="20.7" height="18" fill="#555555"/>
-<rect x="827.8" y="8" width="19.1" height="18" fill="#663399"/>
-<rect x="846.9" y="8" width="15.4" height="18" fill="#89e051"/>
-<rect x="862.2" y="8" width="11.1" height="18" fill="#e34c26"/>
-<rect x="873.3" y="8" width="6.7" height="18" fill="#336790"/>
+<rect x="0.0" y="8" width="314.4" height="18" fill="#f1e05a"/>
+<rect x="314.4" y="8" width="167.5" height="18" fill="#00B4AB"/>
+<rect x="482.0" y="8" width="134.0" height="18" fill="#3178c6"/>
+<rect x="616.0" y="8" width="47.7" height="18" fill="#f34b7d"/>
+<rect x="663.7" y="8" width="35.5" height="18" fill="#00ADD8"/>
+<rect x="699.2" y="8" width="32.8" height="18" fill="#44a51c"/>
+<rect x="732.1" y="8" width="32.1" height="18" fill="#3572A5"/>
+<rect x="764.1" y="8" width="26.0" height="18" fill="#dea584"/>
+<rect x="790.1" y="8" width="22.9" height="18" fill="#DA3434"/>
+<rect x="813.0" y="8" width="18.9" height="18" fill="#555555"/>
+<rect x="831.9" y="8" width="17.4" height="18" fill="#663399"/>
+<rect x="849.3" y="8" width="14.3" height="18" fill="#89e051"/>
+<rect x="863.6" y="8" width="10.2" height="18" fill="#e34c26"/>
+<rect x="873.7" y="8" width="6.3" height="18" fill="#336790"/>
 <rect x="0" y="36" width="10" height="10" rx="2" fill="#f1e05a"/>
-<text x="14" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">JavaScript 39.0%</text>
+<text x="14" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">JavaScript 35.7%</text>
 <rect x="116.4" y="36" width="10" height="10" rx="2" fill="#00B4AB"/>
-<text x="130.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Dart 19.1%</text>
+<text x="130.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Dart 19.0%</text>
 <rect x="194.4" y="36" width="10" height="10" rx="2" fill="#3178c6"/>
-<text x="208.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">TypeScript 16.7%</text>
+<text x="208.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">TypeScript 15.2%</text>
 <rect x="310.8" y="36" width="10" height="10" rx="2" fill="#f34b7d"/>
-<text x="324.8" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">C++ 4.1%</text>
+<text x="324.8" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">C++ 5.4%</text>
 <rect x="376.0" y="36" width="10" height="10" rx="2" fill="#00ADD8"/>
-<text x="390.0" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Go 3.7%</text>
-<rect x="434.8" y="36" width="10" height="10" rx="2" fill="#dea584"/>
-<text x="448.8" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Rust 3.2%</text>
-<rect x="506.4" y="36" width="10" height="10" rx="2" fill="#3572A5"/>
-<text x="520.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Python 3.2%</text>
-<rect x="590.8" y="36" width="10" height="10" rx="2" fill="#DA3434"/>
-<text x="604.8" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">CMake 2.8%</text>
-<rect x="668.8" y="36" width="10" height="10" rx="2" fill="#555555"/>
-<text x="682.8" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">C 2.4%</text>
-<rect x="721.1999999999999" y="36" width="10" height="10" rx="2" fill="#663399"/>
-<text x="735.1999999999999" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">CSS 2.2%</text>
-<rect x="786.4" y="36" width="10" height="10" rx="2" fill="#89e051"/>
-<text x="800.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Shell 1.7%</text>
-<rect x="864.4" y="36" width="10" height="10" rx="2" fill="#e34c26"/>
-<text x="878.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">HTML 1.3%</text>
-<rect x="936.0" y="36" width="10" height="10" rx="2" fill="#336790"/>
-<text x="950.0" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">PLpgSQL 0.8%</text>
+<text x="390.0" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Go 4.0%</text>
+<rect x="434.8" y="36" width="10" height="10" rx="2" fill="#44a51c"/>
+<text x="448.8" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">QML 3.7%</text>
+<rect x="500.0" y="36" width="10" height="10" rx="2" fill="#3572A5"/>
+<text x="514.0" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Python 3.6%</text>
+<rect x="584.4" y="36" width="10" height="10" rx="2" fill="#dea584"/>
+<text x="598.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Rust 3.0%</text>
+<rect x="656.0" y="36" width="10" height="10" rx="2" fill="#DA3434"/>
+<text x="670.0" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">CMake 2.6%</text>
+<rect x="734.0" y="36" width="10" height="10" rx="2" fill="#555555"/>
+<text x="748.0" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">C 2.1%</text>
+<rect x="786.4" y="36" width="10" height="10" rx="2" fill="#663399"/>
+<text x="800.4" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">CSS 2.0%</text>
+<rect x="851.6" y="36" width="10" height="10" rx="2" fill="#89e051"/>
+<text x="865.6" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">Shell 1.6%</text>
+<rect x="929.6" y="36" width="10" height="10" rx="2" fill="#e34c26"/>
+<text x="943.6" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">HTML 1.2%</text>
+<rect x="1001.2" y="36" width="10" height="10" rx="2" fill="#336790"/>
+<text x="1015.2" y="46" font-family="Arial,sans-serif" font-size="11" fill="#adbac7">PLpgSQL 0.7%</text>
 </svg>
