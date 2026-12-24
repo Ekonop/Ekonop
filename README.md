@@ -19,8 +19,10 @@
 Full-stack developer who ships production software end to end — Rust services, Flutter apps, and real-time web platforms. I like building things that are fast, private by design, and actually used: encrypted peer-to-peer chat, offline-first mobile apps, and open-source tools for the Linux/KDE desktop.
 
 - 🔭 Currently building **[tailglass-chat](https://github.com/Ekonop/tailglass-chat)** — an encrypted, serverless peer-to-peer chat app (Rust core, web client with a WASM codec)
-- 🦀 Rust for systems and backends, Flutter/Dart for cross-platform mobile, Go and TypeScript for services and web
+- 🦀 Rust for systems and backends, Flutter/Dart for cross-platform mobile (Clean Architecture, Riverpod, Firebase, Flutter-Rust Bridge), Go and TypeScript for services and web
 - 🐧 Linux/KDE open source — desktop utilities, tray apps, and power-management tooling
+- 🌱 Going deeper on backend engineering, system design, and ML — RAG, local LLM inference, and how systems work beneath the interface
+- 🎨 Design taste: Apple's visual discipline, Linear's dark minimalism, Raycast's interaction design
 - 👀 I review PRs, mentor juniors, and care about the unglamorous parts: CI, release builds, and UX details
 
 ---
@@ -50,6 +52,9 @@ Full-stack developer who ships production software end to end — Rust services,
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Hive](https://img.shields.io/badge/Hive-FF7A00?style=flat-square&logo=hive&logoColor=white)
@@ -79,6 +84,8 @@ Beyond what's public here, I've built internal tools and platforms in org contex
 - **Hermes Connect** — campus companion + Go API gateway (Flutter · Go · Gin · Supabase)
 - **Exam Evaluation Engine** — automated handwritten answer-sheet grading (Go · Python · OpenCV)
 - Currently shipping campus society apps end to end (Go backends, Flutter apps).
+- **Donum** — 3D-printing product work, from model customisation to print-ready geometry
+- Also built: **SynTx**, **Notum**, and Linux utilities for KDE hotspots and network audio
 - LeetCode / NeetCode practice: [neetcode-submissions](https://github.com/Ekonop/neetcode-submissions)
 
 ## 📊 GitHub Stats
