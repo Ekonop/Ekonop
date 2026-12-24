@@ -73,7 +73,6 @@ Full-stack developer who ships production software end to end — Rust services,
 | **[tailglass-chat](https://github.com/Ekonop/tailglass-chat)** | Rust · WASM · Vanilla JS | Encrypted, serverless peer-to-peer chat — native Linux client + web client |
 | **[keep-awake-mode](https://github.com/Ekonop/keep-awake-mode)** | Bash · systemd · QML · KDE Plasma | Keep-Awake power mode + battery applet fork, AUR-ready |
 | **[hotspot-hub](https://github.com/Ekonop/hotspot-hub)** | Python · KDE Plasma | One-click WiFi hotspot tray app with QR guest access |
-| **[texting_app](https://github.com/Ekonop/texting_app)** | Flutter · Rust | Real-time texting app — Flutter frontend, Rust backend |
 
 ## 🤝 Contributions
 
