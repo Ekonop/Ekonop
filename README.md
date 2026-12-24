@@ -16,7 +16,7 @@
 
 ## 👋 About
 
-Full-stack developer who ships production software end to end — Rust services, Flutter apps, real-time web platforms. **VP & Application Development Lead at K-1000 Society**, where I direct mobile development, review PRs, and mentor juniors. I also build open source for the Linux/KDE desktop.
+Full-stack developer who ships production software end to end — Rust services, Flutter apps, real-time web platforms. I direct mobile development, review PRs, and mentor juniors, and I build open source for the Linux/KDE desktop.
 
 ---
 
