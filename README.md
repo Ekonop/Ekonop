@@ -16,7 +16,12 @@
 
 ## 👋 About
 
-Full-stack developer who ships production software end to end — Rust services, Flutter apps, real-time web platforms. I direct mobile development, review PRs, and mentor juniors, and I build open source for the Linux/KDE desktop.
+Full-stack developer who ships production software end to end — Rust services, Flutter apps, and real-time web platforms. I like building things that are fast, private by design, and actually used: encrypted peer-to-peer chat, offline-first mobile apps, and open-source tools for the Linux/KDE desktop.
+
+- 🔭 Currently building **[tailglass-chat](https://github.com/Ekonop/tailglass-chat)** — an encrypted, serverless peer-to-peer chat app (Rust core, web client with a WASM codec)
+- 🦀 Rust for systems and backends, Flutter/Dart for cross-platform mobile, Go and TypeScript for services and web
+- 🐧 Linux/KDE open source — desktop utilities, tray apps, and power-management tooling
+- 👀 I review PRs, mentor juniors, and care about the unglamorous parts: CI, release builds, and UX details
 
 ---
 
@@ -60,6 +65,7 @@ Full-stack developer who ships production software end to end — Rust services,
 
 | Project | Stack | What it is |
 |---------|-------|------------|
+| **[tailglass-chat](https://github.com/Ekonop/tailglass-chat)** | Rust · WASM · Vanilla JS | Encrypted, serverless peer-to-peer chat — native Linux client + web client |
 | **[keep-awake-mode](https://github.com/Ekonop/keep-awake-mode)** | Bash · systemd · QML · KDE Plasma | Keep-Awake power mode + battery applet fork, AUR-ready |
 | **[hotspot-hub](https://github.com/Ekonop/hotspot-hub)** | Python · KDE Plasma | One-click WiFi hotspot tray app with QR guest access |
 | **[texting_app](https://github.com/Ekonop/texting_app)** | Flutter · Rust | Real-time texting app — Flutter frontend, Rust backend |
@@ -72,7 +78,7 @@ Beyond what's public here, I've built internal tools and platforms in org contex
 - **KExplore Attendance** — QR attendance platform for 21 university societies, rotating-token anti-cheat (Next.js · PostgreSQL)
 - **Hermes Connect** — campus companion + Go API gateway (Flutter · Go · Gin · Supabase)
 - **Exam Evaluation Engine** — automated handwritten answer-sheet grading (Go · Python · OpenCV)
-- Currently shipping society apps at **K-1000 Society** (Go backends, Flutter apps) as VP.
+- Currently shipping campus society apps end to end (Go backends, Flutter apps).
 - LeetCode / NeetCode practice: [neetcode-submissions](https://github.com/Ekonop/neetcode-submissions)
 
 ## 📊 GitHub Stats
