@@ -70,9 +70,12 @@ Full-stack developer who ships production software end to end — Rust services,
 
 | Project | Stack | What it is |
 |---------|-------|------------|
-| **[tailglass-chat](https://github.com/Ekonop/tailglass-chat)** | Rust · WASM · Vanilla JS | Encrypted, serverless peer-to-peer chat — native Linux client + web client |
-| **[keep-awake-mode](https://github.com/Ekonop/keep-awake-mode)** | Bash · systemd · QML · KDE Plasma | Keep-Awake power mode + battery applet fork, AUR-ready |
-| **[hotspot-hub](https://github.com/Ekonop/hotspot-hub)** | Python · KDE Plasma | One-click WiFi hotspot tray app with QR guest access |
+| **[tailglass-chat](https://github.com/Ekonop/tailglass-chat)** | Rust · WASM · Vanilla JS | Encrypted, serverless peer-to-peer chat — native Linux client + web client, wire-compatible with tailcatchat |
+| **[kiitpulse](https://github.com/Ekonop/kiitpulse)** | Flutter · Go/Gin · Redis | Hyper-local campus radar — location-scoped trending topics, ephemeral rooms, and voice huddles |
+| **[hotspot-hub](https://github.com/Ekonop/hotspot-hub)** | Python · Rust · KDE Plasma | Concurrent Wi-Fi hotspot engine for Linux — one-click AP, guest QR access, device/bandwidth monitoring, DPI threat radar |
+| **[dynamic-island-pro](https://github.com/Ekonop/dynamic-island-pro)** | QML · C++ · KDE Plasma 6 | Dynamic Island + iPhone Continuity hub for KDE Wayland, paired with [apple-bridge](https://github.com/Ekonop/apple-bridge) |
+| **[solana-trading-terminal](https://github.com/Ekonop/solana-trading-terminal)** | Rust/Axum · Flutter · PostgreSQL | Local-first Solana paper-trading terminal — deterministic backtesting, multi-strategy paper trading, live strategy loop |
+| **[brain-container](https://github.com/Ekonop/brain-container)** | Python · Next.js · Flutter | Privacy-first local AI platform — RAG over your documents, sandboxed plugins, multi-provider LLM support |
 
 ## 🤝 Contributions
 
@@ -87,15 +90,13 @@ Beyond what's public here, I've built internal tools and platforms in org contex
 - Also built: **SynTx**, **Notum**, and Linux utilities for KDE hotspots and network audio
 - LeetCode / NeetCode practice: [neetcode-submissions](https://github.com/Ekonop/neetcode-submissions)
 
-## 📊 GitHub Stats
+## 📊 Languages
 
 <div align="center">
 
-**Languages across all repos** (public + private, real source, forks & vendored build artifacts excluded):
+**Across all repos** — public + private, real source only (forks & vendored build artifacts excluded), auto-refreshed every two weeks:
 
 <img src="assets/languages-all-repos.svg" alt="Language breakdown across all repositories" width="880">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ekonop&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/Ekonop)
 
 </div>
 
@@ -105,6 +106,5 @@ Beyond what's public here, I've built internal tools and platforms in org contex
 
 **Open source, end to end.** 🚀
 
-![Profile views](https://komarev.com/ghpvc/?username=Ekonop&style=flat-square&color=2ea44f&label=Profile+views)
 
 </div>
